@@ -13,8 +13,7 @@ class SplashView extends StatefulWidget {
 }
 
 class _SplashViewState extends State<SplashView> {
-  /// Flutter Life Cycle
-  ///
+
   @override
   void initState() {
     Timer(
