@@ -57,6 +57,9 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/Sebha.png
+  AssetGenImage get sebha => const AssetGenImage('assets/images/Sebha.png');
+
   /// File path: assets/images/bottom_decoration_img.png
   AssetGenImage get bottomDecorationImg =>
       const AssetGenImage('assets/images/bottom_decoration_img.png');
@@ -127,6 +130,7 @@ class $AssetsImagesGen {
 
   /// List of all assets
   List<AssetGenImage> get values => [
+    sebha,
     bottomDecorationImg,
     hadithBackgropundImg,
     headerImg,
